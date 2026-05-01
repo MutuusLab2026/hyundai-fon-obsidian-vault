@@ -1,0 +1,21 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+*~
+
+# Obsidian — workspace/cache는 사용자별이라 제외, 공통 설정은 추적
+.obsidian/workspace
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/*/data.json.bak
+.trash/
+
+# Obsidian Git plugin local state
+.obsidian/plugins/obsidian-git/diff-view.json

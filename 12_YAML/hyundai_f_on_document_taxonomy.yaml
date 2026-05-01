@@ -1,0 +1,23 @@
+project: Hyundai F-ON
+version: v3.6
+taxonomy:
+  blueprint:
+    definition: "상위 실행 설계서: why, what, requirements, architecture, PoC, roadmap, KPI를 포함"
+    folder: "02_Blueprint"
+  architecture:
+    definition: "Blueprint 내 Target Architecture 모델: tier, element, interface, flow, gates를 정의"
+    folder: "02_Architecture"
+  elements:
+    definition: "Architecture를 구성하는 atomic element notes"
+    folder: "03_Elements"
+  requirements:
+    definition: "shall/should 요구사항과 검증 기준"
+    folder: "04_Requirements"
+  traceability:
+    definition: "Blueprint, requirements, elements, gates, evidence 간 연결"
+    folder: "11_Traceability"
+canonical_terms:
+  platform_brand: "Hyundai F-ON"
+  platform_category: "SDV FeatureOps Platform"
+  architecture_subtitle: "Feature Lifecycle & Policy Control Platform"
+  historical_alias: "SDV Feature Platform"

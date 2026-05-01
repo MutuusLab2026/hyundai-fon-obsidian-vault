@@ -1,0 +1,35 @@
+update_id: HFO-UPDATE-v3.6-BLUEPRINT-ARCHITECTURE-SEPARATION
+project: Hyundai F-ON
+version: v3.6
+change_type:
+  - documentation_refactoring
+  - blueprint_addition
+  - traceability_update
+summary: >
+  Blueprint와 Architecture의 차이를 명확히 하고, Obsidian Vault에 Blueprint 전용 문서,
+  Traceability 문서, ADR, YAML taxonomy를 추가한다.
+files_created:
+  - "02_Blueprint/Blueprint MOC.md"
+  - "02_Blueprint/Hyundai F-ON Blueprint.md"
+  - "02_Blueprint/Blueprint - Architecture Relationship.md"
+  - "02_Blueprint/Blueprint - Problem Statement.md"
+  - "02_Blueprint/Blueprint - As-Is To-Be Concept.md"
+  - "02_Blueprint/Blueprint - Requirements Summary.md"
+  - "02_Blueprint/Blueprint - QW PoC Strategy.md"
+  - "02_Blueprint/Blueprint - Governance and Execution Model.md"
+  - "02_Blueprint/Blueprint - Roadmap and Milestones.md"
+  - "02_Blueprint/Blueprint - KPI and Expected Benefits.md"
+  - "02_Architecture/Architecture - Blueprint Positioning.md"
+  - "11_Traceability/Traceability - Blueprint to Architecture.md"
+  - "11_Traceability/Traceability - Blueprint to Requirements.md"
+  - "10_Decisions_ADR/ADR-0008 Blueprint and Architecture Separation.md"
+  - "12_YAML/hyundai_f_on_document_taxonomy.yaml"
+files_updated:
+  - "00_MOC/Hyundai F-ON MOC.md"
+  - "README.md"
+adr_required: true
+adr_created: "10_Decisions_ADR/ADR-0008 Blueprint and Architecture Separation.md"
+review_required:
+  - architecture_owner
+  - blueprint_owner
+  - product_owner
